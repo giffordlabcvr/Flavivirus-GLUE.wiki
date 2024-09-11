@@ -1,0 +1,5 @@
+Welcome to the Flavivirus-GLUE wiki!
+
+Flavivirid-GLUE is a [GLUE](http://glue-tools.cvr.gla.ac.uk/) project for the [flavivirids](https://viralzone.expasy.org/43) (family *Flaviviridae*).
+
+The Flaviviridae comprise enveloped, positive-strand RNA viruses, many of which pose serious risks to human health on a global scale. Arthropod-borne flaviviruses such as Zika virus ([ZIKV](https://www.cdc.gov/zika/index.html)), Dengue virus ([DENV](https://www.cdc.gov/dengue/index.html)), and yellow fever virus ([YFV](https://www.cdc.gov/yellowfever/index.html)) are the causative agents of large-scale outbreaks that result in millions of human infections every year, while the bloodborne hepatitis C virus ([HCV](https://www.who.int/news-room/fact-sheets/detail/hepatitis-c)) is a major cause of chronic liver disease.
