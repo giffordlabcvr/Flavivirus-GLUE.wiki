@@ -4,7 +4,7 @@ EFV sequences were recovered from whole genome sequence (WGS) assemblies via **d
 
 > Some of the species in which we identified novel **endogenous flaviviral elements (EFVs)** Left to right: freshwater jellyfish (*Craspedacusta sowerbyi*), long-horned beetle (*Anoplophora glabripennis*), tadpole shrimp (*Lepidurus arcticus*), tube-eye fish (*Stylephorus chordatus*).
 
-Raw FASTA for EFVs recovered via [database-integrated genome screening (DIGS)](https://giffordlabcvr.github.io/DIGS-tool/) are [**here**](https://github.com/giffordlabcvr/Flavivirus-GLUE-EVE/tree/master/sources/fasta-digs-eve).
+Raw FASTA for EFVs recovered via DIGS are [**here**](https://github.com/giffordlabcvr/Flavivirus-GLUE-EVE/tree/master/sources/fasta-digs-eve).
 
 Sequence-associated data in tabular format are [**here**](https://github.com/giffordlabcvr/Flavivirus-GLUE-EVE/blob/master/tabular/eve/efv-side-data.tsv).
  
