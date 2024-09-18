@@ -21,7 +21,7 @@
 
 ## Paleovirus Project
 
-1. **[Background](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Flavivirus-GLUE-ERV-Project-Background)**
+1. **[Background](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki/Flavivirus-GLUE-ERV-Project-Background)**
 2. **[Schema Extensions](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki/Paleovirus-Schema-Extensions)**
 2. **[Sequences](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki/Paleovirus-Sequences)**
 3. **[Genome Features](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki/Paleovirus-Genome-Features)**
