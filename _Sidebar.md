@@ -12,8 +12,8 @@
 
 ## Core Project
 
-1. **[Overview](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Core-Project-Overview)**
-2. **[Schema Extensions](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Core-Project-Extensions)**
+1. **[Overview](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki/Core-Project-Overview)**
+2. **[Schema Extensions](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki/Core-Project-Extensions)**
 3. **[[Genome Features]]**
 4. **[[Sequence Data]]**
 5. **[[Reference Sequences]]**
