@@ -1,4 +1,6 @@
-The paleovirus component of Flavivirid-GLUE extends GLUE's [core schema](http://glue-tools.cvr.gla.ac.uk/#/coreSchema) to allow the capture of EFV-specific data. These schema extensions are defined in [this file](https://github.com/giffordlabcvr/Flavivirus-GLUE-EVE/blob/master/glue/build/eve/efvSchemaExtensions.glue) and comprise two additional tables: 'locus_data' and 'refcon_data'. Both tables are linked to the main 'sequence' table via the 'sequenceID' field.
+The paleovirus component of Flavivirid-GLUE extends GLUE's [core schema](http://glue-tools.cvr.gla.ac.uk/#/coreSchema) to allow the capture of EFV-specific data. 
+
+These schema extensions are defined in [this file](https://github.com/giffordlabcvr/Flavivirus-GLUE-EVE/blob/master/glue/build/eve/efvSchemaExtensions.glue) and comprise two additional tables: 'locus_data' and 'refcon_data'. Both tables are linked to the main 'sequence' table via the 'sequenceID' field.
 
 The **'locus_data'** table contains EFV locus information: e.g. species, assembly, scaffold, location coordinates.
 
