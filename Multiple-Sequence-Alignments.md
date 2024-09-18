@@ -2,7 +2,7 @@ A 'constrained MSA' is an alignment in which the coordinate space is defined by 
 
 GLUE projects have the option of using a data structure called an **alignment tree** to link constrained MSAs representing different taxonomic levels, and we've used this approach in Flavivirus-GLUE.
 
-![Alignment tree concept](../assets/images/flavi-msa-tree.jpg)
+![Alignment tree concept](./images/flavi-msa-tree.jpg)
 
 > The schematic figure above shows the '**alignment tree**' data structure currently implemented in **Flavivirus-GLUE**.  
 > For the highest taxonomic levels (i.e. at the root) we aligned only the most conserved regions of the genome, whereas for the lower taxonomic levels (i.e. within and below genus level) we aligned complete coding sequences.  
