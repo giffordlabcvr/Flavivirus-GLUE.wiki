@@ -5,3 +5,9 @@ These genera contain viruses that have monopartite genomes ~10 kilobases (Kb) in
 ![HCV genome](./images/hcv-genome.png)
 
 > A schematic representation of the hepatitis C virus (HCV) genome. C=capsid; E=envelope; NS=non-structural; Kb=kilobases
+
+A diverse variety of novel 'flavivirid-like' virus species have been described over recent years.  
+Most of these newly identified viruses have yet to be incorporated into official taxonomy.  
+They exhibit a much greater range of variation in genome structure than is found among representatives of officially recognised flavivirid genera, with genome sizes ranging up to 20Kb, and one novel group – the Jingmenviruses – comprises viruses with genomes that are segmented rather than monopartite.
+
+We defined a [**standard set of genome features**](https://github.com/giffordlabcvr/Flavivirus-GLUE/blob/master/tabular/core/features.tsv) for flavivirids, reflecting current knowledge, and [incorporated this information into Flavivirus-GLUE](https://github.com/giffordlabcvr/Flavivirus-GLUE/blob/master/glue/build/core/flaviviridaeFeatures.glue).
