@@ -1,0 +1,3 @@
+Flavivirus-GLUE extends GLUE's [core schema](http://glue-tools.cvr.gla.ac.uk/#/coreSchema) by incorporating additional fields in the sequence table and a project-specific custom table called 'isolate'. The isolate table links to the main 'sequence' table and contains information about viral isolates, including species, date, and location of sampling.
+
+Schema extensions are defined [here](https://github.com/giffordlabcvr/Flavivirus-GLUE/blob/master/glue/build/core/flaviSchemaExtensions.glue).
