@@ -1,4 +1,4 @@
-Welcome to the **Flavivirus-GLUE** User Guide!
+Welcome to the **[Flavivirus-GLUE](https://github.com/giffordlabcvr/Flavivirus-GLUE)** User Guide!
 
 ### Project Overview
 
