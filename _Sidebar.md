@@ -23,9 +23,8 @@
 
 1. **[Background](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki/Flavivirus-GLUE-EVE-Project-Background)**
 2. **[Schema Extensions](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki/Paleovirus-Schema-Extensions)**
-2. **[Sequences](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki/Paleovirus-Sequences)**
-3. **[Genome Features](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki/Paleovirus-Genome-Features)**
-4. **[Reference Sequences](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki/Paleovirus-Reference-Sequences)**
-5. **[Alignments](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki/Paleovirus-MSAs)**
+3. **[Sequences](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki/Paleovirus-Sequences)**
+4. **[Genome Features](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki/Paleovirus-Genome-Features)**
+5. **[Reference Sequences](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki/Paleovirus-Reference-Sequences)**
 6. **[[Paleovirus Nomenclature]]**
 
