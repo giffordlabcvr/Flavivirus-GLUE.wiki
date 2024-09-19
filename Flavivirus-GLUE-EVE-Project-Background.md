@@ -1,5 +1,5 @@
-We have used GLUE to organize the '**genomic fossil record**' of flavivirids.
-  
+The **Flavivirus-GLUE-EVE** project is an extension to **[Flavivirus-GLUE](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki)** that incorporates data from **endogenous viral elements (EVEs)**.
+
 This page provides a description of Flavivirid-GLUE's paleovirus component, and quick links to specific data items.
 
 **Please note**: Links to files on GitHub are mainly designed to indicate where these files are located within the repository.  
