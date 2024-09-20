@@ -18,8 +18,8 @@ Comparative genomics can be a powerful tool in studying the *Flaviviridae* famil
 
 1. **Viral Evolution and Phylogenetics**
 
-    - **Tracing Evolutionary Relationships**: Comparative genomics allows researchers to reconstruct phylogenetic trees that show the evolutionary history and relationships between different flaviviruses. This helps in understanding how the viruses diverged, the rate of mutation, and how zoonotic events (such as the jump from animals to humans) occurred.
-    - **Recombination and Genetic Exchange**: By comparing whole-genome sequences, scientists can identify recombination events, where different viruses exchange genetic material, contributing to the emergence of new viral strains.
+    - **Tracing Evolutionary Relationships**: Comparative genomics allows researchers to reconstruct phylogenetic trees that show the evolutionary history and relationships between different flaviviruses. This helps in understanding how the viruses diverged, the rate of mutation, and how host-switching events occurred.
+    - **Recombination and Genetic Exchange**: By comparing whole-genome sequences, scientists can identify recombination events, where different virus strains or species have exchanged genetic material, contributing to the emergence of viruses with altered biological properties.
 
 2. **Genotype-Phenotype Correlations**
 
