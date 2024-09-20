@@ -14,7 +14,7 @@ Flavivirus-GLUE, built within the GLUE software framework, provides a comprehens
 
 ### Comparative Genomics and Flavivirus Research
 
-Comparative genomics can be a powerful tool in studying the *Flaviviridae* family, offering insights into viral evolution, pathogenicity, host interactions, and immune evasion. Some key applications include:
+Comparative genomics is a powerful tool in studying flavivirids, offering insights into viral evolution, pathogenicity, host interactions, and immune evasion. Some key applications include:
 
 1. **Viral Evolution and Phylogenetics**
 
