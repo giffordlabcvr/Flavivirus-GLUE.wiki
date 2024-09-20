@@ -50,5 +50,5 @@ Comparative genomics can be a powerful tool in studying the *Flaviviridae* famil
 
     - **Evolutionary Footprints**: Comparative genomics of flaviviruses can extend to identifying endogenous viral elements in host genomes, particularly in vertebrates or invertebrates, which provide clues about historical flavivirus-host interactions. These sequences may also serve as genetic reservoirs for studying viral evolution over longer timescales.
 
-Comparative genomics, by integrating viral genomic data with host and environmental factors, can unlock deep insights into the biology and epidemiology of *Flaviviridae* members like dengue, Zika, yellow fever, and hepatitis C viruses. This knowledge can guide both therapeutic and preventive strategies in combating flavivirus-associated diseases.
+By integrating viral genomic data with host and environmental factors, comparative genomics can reveal key insights into the biology and epidemiology of flavivirids. This knowledge can guide both therapeutic and preventive strategies in combating flavivirus-associated diseases.
 
