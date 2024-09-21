@@ -1,4 +1,6 @@
-We have applied a systematic approach to naming EFV, following a convention developed for [endogenous retroviruses](https://retrovirology.biomedcentral.com/articles/10.1186/s12977-018-0442-1). Each element was assigned a unique identifier (ID) constructed from a defined set of components.
+### Nomenclature for EFVs
+
+We have applied a systematic approach to naming endogenous flavivirids (EFVs), following a convention developed for [endogenous retroviruses](https://retrovirology.biomedcentral.com/articles/10.1186/s12977-018-0442-1). Each individual EFV locus was assigned a unique identifier (ID) constructed from several components, each of which refers to a property of the locus.
 
 ![EFV Nomenclature](./images/efv-nomenclature.png)
 
