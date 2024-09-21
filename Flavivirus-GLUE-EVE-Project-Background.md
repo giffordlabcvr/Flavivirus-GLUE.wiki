@@ -1,6 +1,6 @@
-The **Flavivirus-GLUE-EVE** project is an extension to **[Flavivirus-GLUE](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki)** that incorporates data from **endogenous viral elements (EVEs)**.
+### Endogenous flavivirids
 
-EVEs are virus-derived sequences found within eukaryotic genomes. These sequences can originate from RNA viruses when infection of germline cells leads to virus-derived complementary deoxyribonucleic acid (cDNA) being incorporated into chromosomal DNA so that integrated viral genes are inherited as host alleles. Sometimes, these sequences persist in the gene pool over many generations until they are genetically fixed (i.e. reach a frequency of 100 per cent in the species gene pool).
+**Endogenous viral elements (EVEs)** are virus-derived sequences that occur in the germline genomes of cellular organisms. EVEs derived from a diverse range of virus families have been identified, including flavivirids. These **‘endogenous flavivirids’ (EFVs)** can originate from RNA viruses when infection of germline cells leads to virus-derived complementary deoxyribonucleic acid (cDNA) being incorporated into chromosomal DNA so that integrated viral genes are inherited as host alleles. Sometimes, these sequences persist in the gene pool over many generations until they are genetically fixed (i.e. reach a frequency of 100 per cent in the species gene pool).
 
 This page provides a description of Flavivirid-GLUE's EVE component, and quick links to specific data items.
 
