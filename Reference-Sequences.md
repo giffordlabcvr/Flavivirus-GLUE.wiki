@@ -1,6 +1,6 @@
 We defined 'master' reference sequences to represent recognised flavivirid genera/subgenera, as follows:
 
-#### **Genus *Flavivirus***
+#### **Subgroups of Genus *Flavivirus***
 
 - **_*Mosquito-borne flavivirus group 2*_**: Yellow fever virus 1 ([**NC_002031**](https://www.ncbi.nlm.nih.gov/nuccore/NC_002031))
 - **_*Mosquito-borne flavivirus group 1*_**: Dengue virus 1 ([**NC_001477**](https://www.ncbi.nlm.nih.gov/nuccore/NC_001477))
