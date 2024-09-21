@@ -9,7 +9,7 @@
 
 1. **[Overview](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki/Core-Project-Overview)**
 2. **[Schema Extensions](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki/Core-Project-Extensions)**
-3. **[[Sequences & Metadata]](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki/Sequence-Data)**
+3. **[Sequences & Metadata](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki/Sequence-Data)**
 4. **[[Multiple Sequence Alignments]]**
 
 ## Paleovirus Project
