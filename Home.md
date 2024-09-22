@@ -12,10 +12,10 @@ This resource leverages the GLUE software framework, providing an efficient, sta
 
 1. **Comprehensive Genomic Database**: Flavivirus-GLUE integrates a curated collection of flavivirid genome sequences from various species, providing a robust foundation for comparative genomics research.
 2. **Standardized Data Formats**: All genomic data, including sequences, alignments, and annotations, are standardized, ensuring consistency and interoperability across analyses.
-3. **Relational Data Structure**: The GLUE framework links sequences with complex metadata, allowing for rich, context-driven queries and analyses while minimizing manual pre-processing of datasets.
-4. **Customizable Comparative Genomics Tools**: Researchers can perform customizable genomic analyses, such as evolutionary studies, phylogenetic reconstruction, and genome feature comparisons, tailored to their specific research questions.
-5. **Extensible Platform**: The resource is highly extensible, allowing users to add their own data, annotations, and custom analysis tools, seamlessly integrating them into the core system.
-6. **Reproducible Workflows** Designed to ensure reproducibility, Flavivirus-GLUE enables users to save and share their analyses, allowing for collaboration and transparent research practices.
+3. **Relational Data Structure**: The GLUE framework links sequences with complex metadata, allowing for rich, context-driven queries and analyses.
+4. **Customizable Comparative Genomics Tools**: Flavivirus-GLUE supports customizable genomic analyses tailored to specific research questions.
+5. **Extensible Platform**: Flavivirus-GLUE is highly extensible, allowing users to add their own data, annotations, and custom analysis tools, seamlessly integrating them into the core system.
+6. **Reproducible Workflows** Designed to ensure reproducibility, Flavivirus-GLUE provides a platform for sharing standardised analyses, allowing for collaboration and transparent research practices.
 
 ### Getting Started
 
