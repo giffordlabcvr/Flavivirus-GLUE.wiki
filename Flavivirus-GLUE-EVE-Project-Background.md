@@ -16,4 +16,17 @@ Currently, the distribution and diversity of EFVs remains incompletely character
 
 * **EVE discovery**: Using the EFV sequences provided here as 'probes' for in silico genome screening may enable the detection of novel EFV elements.
 
+The **[Flavivirus-GLUE-EVE](https://github.com/giffordlabcvr/Flaviviridae-GLUE-EVE)** project is designed to provide a comprehensive and accessible resource for the analysis of EFV sequences. Key features include:
+
+- **GLUE Framework Integration:** As part of the Flavivirus-GLUE project, the information contained in this repository can be accessed via GLUE's command layer, minimizing the need for labor-intensive pre-processing and enabling streamlined workflows.
+
+- **Standardized Nomenclature:** A consistent naming system for EFV loci to ensure clarity and interoperability across studies.
+  
+- **Genomic Mapping:** A detailed map showing the precise genomic locations of all known EFV loci in published whole genome sequence assemblies, aiding in comparative genomic studies.
+
+- **Paleovirus Consensus Genomes:** Annotated consensus genomes for the ancient flaviviruses that gave rise to the EFVs, offering a reconstructed view of these viral ancestors.
+
+- **Sequence Alignments:** Pre-aligned EFV sequences and modern flavivirus genomes to facilitate comparative analysis.
+
+- **Evolutionary Phylogenies:** Phylogenetic trees illustrating the evolutionary relationships between EFV sequences and extant flaviviruses, shedding light on the long-term co-evolution of these viruses with their hosts.
 
