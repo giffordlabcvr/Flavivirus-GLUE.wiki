@@ -6,4 +6,14 @@
 
 Currently, the distribution and diversity of EFVs remains incompletely characterized. Progress in characterising and analysing these elements has been hampered by the challenges encountered attempting to analyse their fragmentary and degenerated sequences. **Flavivirus-GLUE-EVE** aims to address these issues.
 
-These pages provides a description of Flavivirid-GLUE's EVE component, and quick links to specific data items. **Please note**: Links to files on GitHub are mainly designed to indicate where these files are located within the repository.  To investigate files (e.g. tree files) in the appropriate software context we recommend [**downloading the entire repository**](https://github.com/giffordlabcvr/Flavivirus-GLUE-EVE/zipball/master) and browsing locally.
+### Relevance to flavivirus research
+
+* **Evolution**: EVEs provide insights into the long-term evolutionary history of virus groups, which greatly influences how we understand their biology. 
+
+* **Genomics**: Some EFVs may have, or have had, functional roles as host alleles.
+
+* **Virus discovery**: When new flavivirus species are identified, inclusion of EVEs in phylogenetic analyses can provide useful contextual information. Addionally, the EFV sequences collated here can be used to exclude any potential 'false positive' hits that arise in metagenomics-driven virus discovery efforts (i.e. sequences that seem to represent new flaviviruses but in fact derive from genomic DNA).
+
+* **EVE discovery**: Using the EFV sequences provided here as 'probes' for in silico genome screening may enable the detection of novel EFV elements.
+
+
