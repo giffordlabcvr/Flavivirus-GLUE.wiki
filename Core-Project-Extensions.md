@@ -14,6 +14,7 @@ The **sequence** table of GLUE's core schema was extended to include the followi
 | *gb_update_date*     | VARCHAR   | Date of most recent GenBank update              |
 | *subfamily*          | VARCHAR   | Taxonomy - virus subfamily                      |
 | *genus*              | VARCHAR   | Taxonomy - virus genus                          |
+| *subgenus*           | VARCHAR   | Taxonomy - virus subgenus                          |
 | *clade*              | VARCHAR   | Taxonomy - virus clade                          |
 | *length*             | INTEGER   | Length of the sequence                          |
 | *pubmed_id*          | INTEGER   | PubMed ID of manuscript associated with GenBank entry |
