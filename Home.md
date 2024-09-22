@@ -15,15 +15,15 @@ This resource leverages the GLUE software framework, providing an efficient, sta
 3. **Relational Data Structure**: The GLUE framework links sequences with complex metadata, allowing for rich, context-driven queries and analyses.
 4. **Customizable Comparative Genomics Tools**: Flavivirus-GLUE supports customizable genomic analyses tailored to specific research questions.
 5. **Extensible Platform**: Flavivirus-GLUE is highly extensible, allowing users to add their own data, annotations, and custom analysis tools, seamlessly integrating them into the core system.
-6. **Reproducible Workflows** Designed to ensure reproducibility, Flavivirus-GLUE provides a platform for sharing standardised analyses, allowing for collaboration and transparent research practices.
+6. **Reproducible Workflows**: Designed to ensure reproducibility, Flavivirus-GLUE provides a platform for sharing standardised analyses, allowing for collaboration and transparent research practices.
 
 ### Getting Started
 
 To begin using Flavivirus-GLUE for comparative genomic analysis, follow these steps:
 
-1. **Install GLUE** First, install the GLUE software framework, which forms the backbone of Flavivirus-GLUE. You can either opt for a native installation or use Docker, depending on your preferences and system setup.
-2. **Download and Import the Core Project** Once GLUE is installed, download the Flavivirus-GLUE core project, which contains the essential flavivirus sequences, annotations, and alignment data. After downloading, import the core project into GLUE to start working with the data.
-3. **Optionally Build Project Extensions**  Flavivirus-GLUE can be extended with additional datasets and analysis tools. For example, you can add the Flavivirus-GLUE-EVE extension, which integrates endogenous viral element (EVE) sequences derived from flaviviruses, enabling the exploration of viral elements embedded in host genomes.
+1. **Install GLUE**: First, install the GLUE software framework, which forms the backbone of Flavivirus-GLUE. You can either opt for a native installation or use Docker, depending on your preferences and system setup.
+2. **Download and Import the Core Project**: Once GLUE is installed, download the Flavivirus-GLUE core project, which contains the essential flavivirus sequences, annotations, and alignment data. After downloading, import the core project into GLUE to start working with the data.
+3. **Optionally Build Project Extensions**:  Flavivirus-GLUE can be extended with additional datasets and analysis tools. For example, you can add the Flavivirus-GLUE-EVE extension, which integrates endogenous viral element (EVE) sequences derived from flaviviruses, enabling the exploration of viral elements embedded in host genomes.
 
 
 
