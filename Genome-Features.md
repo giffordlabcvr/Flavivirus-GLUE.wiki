@@ -6,7 +6,7 @@ These genera contain viruses that have monopartite genomes ~10 kilobases (Kb) in
 
 ![HCV genome](./images/hcv-genome.png)
 
-> A schematic representation of the hepatitis C virus (HCV) genome. C=capsid; E=envelope; NS=non-structural; Kb=kilobases
+> **HCV Genome Features** A schematic representation of the hepatitis C virus (HCV) genome. C=capsid; E=envelope; NS=non-structural; Kb=kilobases
 
 A diverse variety of novel 'flavivirid-like' virus species have been described over recent years.
  
