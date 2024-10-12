@@ -25,6 +25,8 @@ The project-specific extensions comprise two **custom tables**:
 
 ### Refcon Data table
 
+* * * * *
+
 A custom table was defined to capture reference/consensus sequence-associated information, as follows:
 
 | Parameter            | Type      | Definition                                      |
@@ -50,3 +52,5 @@ A custom table was defined to capture information associated with individual EVE
 | *end*                | INTEGER   | End position of the locus on the scaffold       |
 | *orientation*        | VARCHAR   | Orientation of the locus (plus or minus strand) |
 | *length*             | INTEGER   | Length of the locus in nucleotides              |
+
+* * * * *
