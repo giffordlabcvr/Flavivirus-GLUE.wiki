@@ -9,11 +9,11 @@
 
 1. **[Overview](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki/Core-Project-Overview)**
 2. **[Schema Extensions](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki/Core-Project-Extensions)**
-3. **[Genome Feature Definitions](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki/Genome-Features)**
+3. **[Genome Features](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki/Genome-Features)**
 4. **[Sequences & Metadata](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki/Sequence-Data)**
 5. **[[Multiple Sequence Alignments]]**
 
-## Paleovirus Project
+## EVE Project
 
 1. **[Background](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki/Flavivirus-GLUE-EVE-Project-Background)**
 2. **[Schema Extensions](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki/Paleovirus-Schema-Extensions)**
