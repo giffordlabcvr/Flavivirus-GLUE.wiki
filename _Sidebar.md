@@ -13,7 +13,7 @@
 4. **[[Variations]]**
 5. **[[Scripting Layer]]**
 
-## Core Project
+## Flavivirid Core Project
 
 1. **[Overview](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki/Core-Project-Overview)**
 2. **[Schema Extensions](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki/Core-Project-Extensions)**
