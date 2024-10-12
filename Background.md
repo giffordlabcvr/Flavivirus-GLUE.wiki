@@ -14,6 +14,30 @@ Flavivirus-GLUE, built within the GLUE software framework, provides a comprehens
 
 **Note**: Those specifically interested in **hepatitis C virus (HCV)** may want to investigate [**HCV-GLUE**](https://github.com/giffordlabcvr/HCV-GLUE) and [**NCBI-HCV-GLUE**](https://github.com/giffordlabcvr/NCBI-HCV-GLUE). This family of GLUE projects was developed specifically for HCV and incorporates a **graphical user interface (GUI)** that allows users to browse and interrogate the underlying GLUE database via a web browser. The University of Glasgow hosts a web instance of the [**GUI version of HCV-GLUE**](http://hcv-glue.cvr.gla.ac.uk/).
 
+### Flavirus Ecology and Evolution
+
+* * * * *
+
+Flaviviruses have been particularly well studied from ecological and evolutionary perspectives due to several factors that make them ideal candidates for such investigations:
+
+1.  **Global Public Health Importance**: Many flaviviruses, such as dengue virus (DENV), Zika virus, West Nile virus, and yellow fever virus, are significant human pathogens. Their association with large-scale epidemics, vector-borne transmission, and serious diseases, including hemorrhagic fevers, encephalitis, and congenital defects, has driven extensive research to understand their spread, evolution, and interaction with hosts. The need to control these diseases has spurred ecological and evolutionary studies aimed at informing public health interventions, vaccine development, and antiviral strategies.
+
+2.  **Diverse Transmission Routes**: Flaviviruses are primarily transmitted by mosquitoes (Aedes and Culex species), which makes them an important subject for studies at the intersection of virology, entomology, and ecology. Their transmission cycle often involves complex interactions between mosquitoes, animal hosts (such as birds or mammals), and humans, providing an excellent model for understanding virus evolution in relation to ecological factors like host diversity, vector ecology, and climate.
+
+3.  **Wide Geographical Distribution**: Flaviviruses are distributed across tropical, subtropical, and temperate regions, making them accessible for study in diverse ecological settings. This has allowed researchers to investigate how environmental factors influence the evolution and epidemiology of these viruses in different ecosystems. The geographic spread also means flaviviruses are involved in zoonotic spillovers, a topic of growing interest in the field of evolutionary virology.
+
+4.  **Rich Genomic and Phylogenetic Data**: Over the years, a vast amount of flavivirus sequence data has been accumulated in public databases, making it easier to study their evolution and molecular epidemiology. This availability of genomic data, combined with advancements in sequencing technology, has enabled researchers to track genetic diversity, reconstruct transmission chains, and explore virus-host coevolution in great detail.
+
+5.  **High Mutation Rates and Genetic Diversity**: Like other RNA viruses, flaviviruses exhibit high mutation rates, resulting in significant genetic diversity within and between strains. This diversity provides an excellent foundation for studies on viral evolution, including analyses of natural selection, recombination, and host adaptation. Flavivirus evolution can be studied across multiple scales, from individual hosts to global pandemics, providing insight into viral persistence and emergence.
+
+6.  **Vaccine and Drug Development Efforts**: Understanding the evolution and ecology of flaviviruses is crucial for developing vaccines and antiviral drugs. The success of the yellow fever vaccine, and the more recent attention to dengue and Zika virus vaccines, has further motivated the study of flavivirus evolution and immune evasion mechanisms. Researchers have focused on how viral genotypes and phenotypes interact with host immunity and vaccination efforts, and how evolutionary changes might impact vaccine efficacy.
+
+7.  **Vector Control Strategies**: Given the critical role of mosquitoes in flavivirus transmission, evolutionary and ecological studies have been closely linked with efforts to control vector populations. This has included research into how viral evolution might influence vector competence, mosquito-virus interactions, and the success of vector control measures such as insecticides or genetically modified mosquitoes.
+
+The combination of public health urgency, ecological complexity, and availability of rich genomic resources has positioned flaviviruses as a particularly attractive target for extensive ecological and evolutionary research.
+
+
+
 ### Comparative Genomics and Flavivirus Research
 
 * * * * *
