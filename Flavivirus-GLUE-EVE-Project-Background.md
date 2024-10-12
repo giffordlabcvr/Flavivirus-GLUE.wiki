@@ -1,3 +1,7 @@
+### Overview
+
+* * * * *
+
 ![Timeline of flavivirus evolution](./images/flavi-timeline.png)
 
 > **A proposed timeline of flavivirus evolution**: A model for long-term evolution of flavivirids, taken from [Bamford et al, 2022](https://doi.org/10.1093/ve/veac085). The time-scaled tree shows the phylogenetic relationships of flavivirids calibrated using information obtained from analysis of EVEs, co-phyletic analysis, and the fossil record of haematophagous arthropods. Symbols on the phylogenies indicate types of calibration as shown in the key. Codivergence type A = codivergence supported by co-phylogeny. Codivergence type B = potential codivergence-based calibrations without supporting evidence. Vertical lines to right of the tree show taxonomic groups. MYA=million years ago.
