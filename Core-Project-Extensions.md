@@ -4,6 +4,8 @@ Schema extensions are defined [here](https://github.com/giffordlabcvr/Flavivirus
 
 ### Sequence table extensions
 
+* * * * *
+
 The **sequence** table of GLUE's core schema was extended to include the following additional fields:
 
 | Parameter            | Type      | Definition                                      |
@@ -35,3 +37,4 @@ A custom table was defined to capture isolate-associated information, as follows
 | *collection_month*   | VARCHAR   | Month virus was isolated                        |
 | *collection_month_day* | INTEGER | Day of month virus was isolated                 |
 
+* * * * *
