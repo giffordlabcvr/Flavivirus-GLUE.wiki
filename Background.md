@@ -1,5 +1,7 @@
 ### Overview
 
+* * * * *
+
 Flavivirids (family *Flaviviridae*) are a group of positive-strand ribonucleic acid (RNA) viruses that include several significant pathogens impacting human and animal health on a global scale.
 
 The family is divided into four recognized genera: *Pegivirus*, *Pestivirus*, *Hepacivirus*, and *Flavivirus*. While pegiviruses are not currently known to cause disease, pestiviruses affect livestock such as cattle and pigs, leading to substantial economic losses. The hepaciviruses include hepatitis C virus (HCV), a leading cause of chronic liver disease worldwide. Flaviviruses—the most well-known genus in the family—are transmitted by blood-feeding arthropod vectors such as mosquitoes and ticks, resulting in widespread outbreaks of diseases such as Dengue, Yellow fever, and Zika. The public health burden of these viruses is particularly significant in tropical and subtropical regions, where climate change, urbanization, and global travel contribute to the spread of vector-borne diseases.
@@ -13,6 +15,8 @@ Flavivirus-GLUE, built within the GLUE software framework, provides a comprehens
 **Note**: Those specifically interested in **hepatitis C virus (HCV)** may want to investigate [**HCV-GLUE**](https://github.com/giffordlabcvr/HCV-GLUE) and [**NCBI-HCV-GLUE**](https://github.com/giffordlabcvr/NCBI-HCV-GLUE). This family of GLUE projects was developed specifically for HCV and incorporates a **graphical user interface (GUI)** that allows users to browse and interrogate the underlying GLUE database via a web browser. The University of Glasgow hosts a web instance of the [**GUI version of HCV-GLUE**](http://hcv-glue.cvr.gla.ac.uk/).
 
 ### Comparative Genomics and Flavivirus Research
+
+* * * * *
 
 Comparative genomics is a powerful tool in studying flavivirids, offering insights into viral evolution, pathogenicity, host interactions, and immune evasion. Some key applications include:
 
@@ -52,3 +56,4 @@ Comparative genomics is a powerful tool in studying flavivirids, offering insigh
 
 By integrating viral genomic data with host and environmental factors, comparative genomics can reveal key insights into the biology and epidemiology of flavivirids. This knowledge can guide both therapeutic and preventive strategies in combating flavivirus-associated diseases.
 
+* * * * *
