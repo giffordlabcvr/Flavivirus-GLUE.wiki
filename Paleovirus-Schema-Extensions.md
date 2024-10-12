@@ -40,6 +40,8 @@ A custom table was defined to capture reference/consensus sequence-associated in
 
 ### Locus Data table
 
+* * * * *
+
 A custom table was defined to capture information associated with individual EVE loci, as follows:
 
 | Parameter            | Type      | Definition                                      |
