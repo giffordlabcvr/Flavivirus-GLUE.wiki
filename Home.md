@@ -2,6 +2,8 @@ Welcome to the **[Flavivirus-GLUE](https://github.com/giffordlabcvr/Flavivirus-G
 
 ### Project Overview
 
+* * * * *
+
 **Flavivirus-GLUE is a specialized resource designed to support the comparative analysis of [flavivirid](https://ictv.global/report/chapter/flaviviridae/flaviviridae) genomes**.
 
 Flavivirids (family *Flaviviridae*) are a group of positive-strand ribonucleic acid (RNA) viruses that pose serious risks to human and animal health on a global scale. These viruses are responsible for a wide range of diseases, including several that are transmitted by blood-feeding insects, and can lead to severe outbreaks, particularly in tropical and subtropical regions. Their impact is compounded by factors like climate change and global travel, making them a critical focus for public health efforts and scientific research.
@@ -9,6 +11,8 @@ Flavivirids (family *Flaviviridae*) are a group of positive-strand ribonucleic a
 This resource leverages the GLUE software framework, providing an efficient, standardized platform for analyzing viral genomes. By integrating sequences, annotations, and relational data into a comprehensive, extensible system, Flavivirus-GLUE aims to facilitate advanced computational analysis, reducing the need for manual data handling and enabling researchers to focus on scientific discovery.
 
 ### Key Features
+
+* * * * *
 
 1. **Comprehensive Genomic Database**: Flavivirus-GLUE integrates a curated collection of flavivirid genome sequences from various species, providing a robust foundation for comparative genomics research.
 2. **Standardized Data Formats**: All genomic data, including sequences, alignments, and annotations, are standardized, ensuring consistency and interoperability across analyses.
@@ -19,6 +23,8 @@ This resource leverages the GLUE software framework, providing an efficient, sta
 
 ### Getting Started
 
+* * * * *
+
 To begin using Flavivirus-GLUE for comparative genomic analysis, follow these steps:
 
 1. **Install GLUE**: First, install the GLUE software framework, which forms the backbone of Flavivirus-GLUE. You can either opt for a native installation or use Docker, depending on your preferences and system setup.
@@ -28,4 +34,4 @@ To begin using Flavivirus-GLUE for comparative genomic analysis, follow these st
 
 
 
-
+* * * * *
