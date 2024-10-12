@@ -4,6 +4,7 @@
 2. **[[Background]]**
 3. **[[Requirements]]**
 4. **[[Installation]]**
+5. **[[Usage]]**
 
 ## GLUE Concepts
 
