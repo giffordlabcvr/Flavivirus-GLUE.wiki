@@ -1,4 +1,4 @@
-### Overview
+### Endogenous Flaviviral Elements
 
 * * * * *
 
@@ -12,6 +12,8 @@ Currently, the distribution and diversity of EFVs remains incompletely character
 
 ### Relevance to flavivirus research
 
+* * * * *
+
 * **Evolution**: EVEs provide insights into the long-term evolutionary history of virus groups, which greatly influences how we understand their biology. 
 
 * **Genomics**: Some EFVs may have, or have had, functional roles as host alleles.
@@ -21,6 +23,8 @@ Currently, the distribution and diversity of EFVs remains incompletely character
 * **EVE discovery**: Using the EFV sequences provided here as 'probes' for in silico genome screening may enable the detection of novel EFV elements.
 
 ### What the Flavivirus-GLUE EVE Extension Offers:
+
+* * * * *
 
 The **[Flavivirus-GLUE-EVE](https://github.com/giffordlabcvr/Flaviviridae-GLUE-EVE)** project is designed to provide a comprehensive and accessible resource for the analysis of EFV sequences. Key features include:
 
@@ -36,3 +40,4 @@ The **[Flavivirus-GLUE-EVE](https://github.com/giffordlabcvr/Flaviviridae-GLUE-E
 
 - **Evolutionary Phylogenies:** Phylogenetic trees illustrating the evolutionary relationships between EFV sequences and extant flaviviruses, shedding light on the long-term co-evolution of these viruses with their hosts.
 
+* * * * *
