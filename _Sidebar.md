@@ -5,6 +5,14 @@
 3. **[[Requirements]]**
 4. **[[Installation]]**
 
+## GLUE Concepts
+
+1. **[Project Data Model](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki/Core-Schema)**
+2. **[[Interacting with Projects]]**
+3. **[Alignment Tree](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki/Alignment-Tree)**
+4. **[[Variations]]**
+5. **[[Scripting Layer]]**
+
 ## Core Project
 
 1. **[Overview](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki/Core-Project-Overview)**
