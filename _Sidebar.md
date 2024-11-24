@@ -3,8 +3,10 @@
 1. **[Home](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki)**
 2. **[[Background]]**
 3. **[[Requirements]]**
-4. **[[Installation]]**
-5. **[[Usage]]**
+4. **[Native Installation](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki/Native-Installation)**
+5. **[Docker Installation](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki/Docker-Installation)**
+6. **[Usage](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki/Usage-Overview)**
+
 
 ## GLUE Concepts
 
