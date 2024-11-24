@@ -1,8 +1,6 @@
 Welcome to the **[Flavivirus-GLUE](https://github.com/giffordlabcvr/Flavivirus-GLUE)** User Guide!
 
-### Project Overview
-
-* * * * *
+## Project Overview
 
 **Flavivirus-GLUE is a specialized resource designed to support comparative analysis of [flavivirid](https://ictv.global/report/chapter/flaviviridae/flaviviridae) genomes**.
 
@@ -10,9 +8,9 @@ Flavivirids (family *Flaviviridae*) are a group of positive-strand ribonucleic a
 
 This resource leverages the GLUE software framework, providing an efficient, standardized platform for analyzing viral genomes. By integrating sequences, annotations, and relational data into a comprehensive, extensible system, Flavivirus-GLUE aims to facilitate advanced computational analysis, reducing the need for manual data handling and enabling researchers to focus on scientific discovery.
 
-### Key Features
-
 * * * * *
+
+## Key Features
 
 1. **Comprehensive Genomic Database**: Flavivirus-GLUE integrates a curated collection of flavivirid genome sequences from various species, providing a robust foundation for comparative genomics research.
 2. **Standardized Data Formats**: All genomic data, including sequences, alignments, and annotations, are standardized, ensuring consistency and interoperability across analyses.
@@ -21,9 +19,9 @@ This resource leverages the GLUE software framework, providing an efficient, sta
 5. **Extensible Platform**: Flavivirus-GLUE is highly extensible, allowing users to add their own data, annotations, and custom analysis tools, seamlessly integrating them into the core system.
 6. **Reproducible Workflows**: Designed to ensure reproducibility, Flavivirus-GLUE provides a platform for sharing standardised analyses, allowing for collaboration and transparent research practices.
 
-### Getting Started
-
 * * * * *
+
+## Getting Started
 
 To begin using Flavivirus-GLUE for comparative genomic analysis, follow these steps:
 
@@ -31,10 +29,9 @@ To begin using Flavivirus-GLUE for comparative genomic analysis, follow these st
 2. **Download and Import the Core Project**: Once GLUE is installed, download the Flavivirus-GLUE core project, which contains the essential flavivirus sequences, annotations, and alignment data. After downloading, import the core project into GLUE to start working with the data.
 3. **Optionally Build Project Extensions**:  Flavivirus-GLUE can be extended with additional datasets and analysis tools. For example, you can add the Flavivirus-GLUE-EVE extension, which integrates endogenous viral element (EVE) sequences derived from flaviviruses, enabling the exploration of viral elements embedded in host genomes.
 
-* * * * *
 
-
-**Note**: Those specifically interested in **hepatitis C virus (HCV)** may want to investigate [**HCV-GLUE**](https://github.com/giffordlabcvr/HCV-GLUE) and [**NCBI-HCV-GLUE**](https://github.com/giffordlabcvr/NCBI-HCV-GLUE). This family of GLUE projects was developed specifically for HCV and incorporates a **graphical user interface (GUI)** that allows users to browse and interrogate the underlying GLUE database via a web browser. The University of Glasgow hosts a web instance of the [**GUI version of HCV-GLUE**](http://hcv-glue.cvr.gla.ac.uk/).
+> [!NOTE]
+> Those specifically interested in **hepatitis C virus (HCV)** may want to investigate [**HCV-GLUE**](https://github.com/giffordlabcvr/HCV-GLUE) and [**NCBI-HCV-GLUE**](https://github.com/giffordlabcvr/NCBI-HCV-GLUE). This family of GLUE projects was developed specifically for HCV and incorporates a **graphical user interface (GUI)** that allows users to browse and interrogate the underlying GLUE database via a web browser. The University of Glasgow hosts a web instance of the [**GUI version of HCV-GLUE**](http://hcv-glue.cvr.gla.ac.uk/).
 
 
 * * * * *
