@@ -1,11 +1,11 @@
-### Overview
-
-* * * * * 
-
 The **GLUE scripting layer** allows you to add custom logic to your GLUE projects in the form of JavaScript programs. These programs run within the GLUE engine. They may run GLUE commands in the context of other computations. They can also be encapsulated within modules, allowing your custom logic to be invoked from other parts of the project. The main uses of the scripting layer are:
 
 -   To execute a step in your project build. Using the scripting layer here means the build can use more complex, dynamic logic.
 -   To perform some analysis of project data. The scripting layer may access any part of the GLUE project, using any GLUE command, so it can be used to execute code associated with a research question.
+
+* * * * *
+
+## Contents
 
 **The key aspects of the scripting layer are covered below**
 
@@ -16,9 +16,9 @@ The **GLUE scripting layer** allows you to add custom logic to your GLUE project
 - **[Encapsulating JavaScript programs as modules](#encapsulating-javascript-programs-as-modules)**
 
 
-### JavaScript background
-
 * * * * *
+
+## JavaScript background
 
 JavaScript is a high-level, dynamic, general-purpose interpreted programming language. It is widely used, within web browsers, for server-side development and elsewhere. Consequently, there are plenty of books and online resources for learning JavaScript, and these provide the best way to learn JavaScript. Some options are:
 
@@ -29,9 +29,9 @@ The version of JavaScript which is available for use within the GLUE scripting l
 
 Contrary to what you might expect, the GLUE engine is not written in JavaScript; it is actually written in Java, which is a different language altogether. JavaScript programs within GLUE projects interact with the GLUE engine purely via the [GLUE command layer](http://glue-tools.cvr.gla.ac.uk/#/commandLayer).
 
-### Your first JavaScript program: logging to the console
-
 * * * * *
+
+## Your first JavaScript program: logging to the console
 
 We will create some JavaScript programs and run them within GLUE. Please ensure you have the GLUE [example project](http://glue-tools.cvr.gla.ac.uk/#/exampleProject) in place, as some of the examples rely on this. For your first JavaScript program, use a text editor to create a file within the `exampleProject` directory called `helloWorld.js`. Paste the following code into the file, and save it:
 
@@ -71,9 +71,10 @@ OK
 
 ```
 
-### Invoking GLUE commands from JavaScript
 
 * * * * *
+
+## Invoking GLUE commands from JavaScript
 
 The `glue` object also provides functions for invoking GLUE commands. In your text editor, create a file within the `exampleProject` directory called `listProjects.js`, containing this code:
 
@@ -278,9 +279,10 @@ glue.inMode("/reference/"+refSeqName+"/feature-location/"+featureName, function(
 
 Note that the mode-wrapping feature that is available in the command line interpreter cannot be used within the scripting layer; `glue.inMode` must be used to change modes.
 
-### Using underscore.js
 
 * * * * *
+
+## Using underscore.js
 
 [Underscore.js](http://underscorejs.org/) is a general-purpose library containing a set of functional programming utilities which are absent from ECMAScript 5.1. It is not strictly necessary to use underscore.js in the GLUE scripting layer but we have found to be useful and so we have built underscore.js into GLUE so that it is always available. For example here we use the `_.each` utility from underscore.js to iterate over a list using a function:
 
@@ -295,9 +297,9 @@ _.each(features, function(feature) {
 
 ```
 
-### Encapsulating JavaScript programs as modules
-
 * * * * *
+
+## Encapsulating JavaScript programs as modules
 
 As we have seen, the [run script](http://glue-tools.cvr.gla.ac.uk/#/nonModeCommands/command/run_script) command can be used to run JavaScript programs directly from a file. The [ecmaFunctionInvoker](http://glue-tools.cvr.gla.ac.uk/#/moduleReference/moduleType/ecmaFunctionInvoker) module type provides an additional mechanism for running JavaScript programs, encapsulated as [GLUE modules](http://glue-tools.cvr.gla.ac.uk/#/modules). This has several benefits:
 
@@ -421,5 +423,6 @@ Mode path: /project/example
 GLUE>
 
 ```
+
 
 * * * * *
