@@ -20,6 +20,9 @@ Currently, the distribution and diversity of EFVs remains incompletely character
 
 * **EVE discovery**: Using the EFV sequences provided here as 'probes' for in silico genome screening may enable the detection of novel EFV elements.
 
+* * * * *
+
+
 ## What the Flavivirus-GLUE EVE Extension Offers:
 
 The **[Flavivirus-GLUE-EVE](https://github.com/giffordlabcvr/Flaviviridae-GLUE-EVE)** project is designed to provide a comprehensive and accessible resource for the analysis of EFV sequences. Key features include:
