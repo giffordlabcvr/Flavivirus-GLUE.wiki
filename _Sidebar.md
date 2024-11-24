@@ -9,10 +9,13 @@
 ## GLUE Concepts
 
 1. **[Project Data Model](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki/Core-Schema)**
-2. **[[Interacting with Projects]]**
-3. **[Alignment Tree](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki/Alignment-Tree)**
-4. **[[Variations]]**
-5. **[[Scripting Layer]]**
+2. **[[Command Layer]]**
+3. **[Schema Extensions](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Schema-Extensions)**
+4. **[[Modules]]**
+5. **[Alignments](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki/Alignment-Tree)**
+6. **[[Variations]]**
+7. **[[Scripting Layer]]**
+
 
 ## Flavivirid Core Project
 
@@ -21,6 +24,8 @@
 3. **[Genome Features](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki/Genome-Features)**
 4. **[Sequences & Metadata](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki/Sequence-Data)**
 5. **[[Multiple Sequence Alignments]]**
+
+
 
 ## EVE Project
 
