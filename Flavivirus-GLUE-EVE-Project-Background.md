@@ -10,7 +10,7 @@ Currently, the distribution and diversity of EFVs remains incompletely character
 
 * * * * *
 
-## Relevance to flavivirus research
+## Relevance to Flavivirus Research
 
 * **Evolution**: EVEs provide insights into the long-term evolutionary history of virus groups, which greatly influences how we understand their biology. 
 
