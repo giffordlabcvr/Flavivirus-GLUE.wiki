@@ -23,10 +23,7 @@
 
 1. **[Overview](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki/Core-Project-Overview)**
 2. **[Schema Extensions](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki/Core-Project-Extensions)**
-3. **[Genome Features](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki/Genome-Features)**
-4. **[Sequences & Metadata](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki/Sequence-Data)**
-5. **[[Multiple Sequence Alignments]]**
-
+3. **[[Project Data]]**
 
 
 ## EVE Project
