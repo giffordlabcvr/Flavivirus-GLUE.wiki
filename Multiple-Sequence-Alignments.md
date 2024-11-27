@@ -1,3 +1,5 @@
+## Multiple Sequence Alignments
+
 In GLUE, a 'constrained MSA' is an multiple sequence alignment (MSA) in which the coordinate space is defined by a selected reference sequence. Where alignment members contain insertions relative to the reference sequence, the inserted sequences are recorded and stored (i.e. sequence data is never deleted).
 
 GLUE projects have the option of using a data structure called an **alignment tree** to link constrained MSAs representing different taxonomic levels, and we've used this approach in Flavivirus-GLUE.
