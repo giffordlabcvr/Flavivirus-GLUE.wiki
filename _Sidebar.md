@@ -12,8 +12,7 @@
 
 1. **[Overview](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki/Core-Project-Overview)**
 2. **[Schema Extensions](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki/Core-Project-Extensions)**
-3. **[[Project Data]]**
-
+3. **[[Core Project Data]]**
 
 ## EVE Project
 
