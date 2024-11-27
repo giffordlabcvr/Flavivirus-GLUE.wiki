@@ -8,17 +8,6 @@
 6. **[Usage](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki/Usage-Overview)**
 
 
-## GLUE Concepts
-
-1. **[Project Data Model](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki/Core-Schema)**
-2. **[[Command Layer]]**
-3. **[Schema Extensions](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Schema-Extensions)**
-4. **[[Modules]]**
-5. **[Alignments](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki/Alignment-Tree)**
-6. **[[Variations]]**
-7. **[[Scripting Layer]]**
-
-
 ## Flavivirid Core Project
 
 1. **[Overview](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki/Core-Project-Overview)**
