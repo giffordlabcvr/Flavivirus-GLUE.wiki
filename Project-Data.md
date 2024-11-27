@@ -18,7 +18,7 @@ They exhibit a much greater range of variation in genome structure than is found
 
 * * * * *
 
-## Sequence
+## Sequence Data
 
 The sequence data in this project are organised into multiple distinct sources.
 
