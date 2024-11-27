@@ -1,6 +1,6 @@
-Welcome to the **[Flavivirus-GLUE](https://github.com/giffordlabcvr/Flavivirus-GLUE)** User Guide!
-
 ## Project Overview
+
+Welcome to the **[Flavivirus-GLUE](https://github.com/giffordlabcvr/Flavivirus-GLUE)** User Guide!
 
 **Flavivirus-GLUE is a specialized resource designed to support comparative analysis of [flavivirid](https://ictv.global/report/chapter/flaviviridae/flaviviridae) genomes**.
 
